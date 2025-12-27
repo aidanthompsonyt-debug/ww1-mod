@@ -1,8 +1,8 @@
 {
-    "name": "CHANGEME",
-    "author": "CHANGEME",
-    "version": "1.0.0",
-    "description": "This is a template for a mod",
-    "RepoUrl": "https://github.com/author/name",
-    "iconPath": "icon.png"
+  "name": "WW1 Mod",
+  "author": "aidanthompsonyt",
+  "version": "0.1.0",
+  "description": "WW1 trench warfare, shell shock, and early warfare mechanics",
+  "main": "WW1Mod.Main",
+  "nml": true
 }
